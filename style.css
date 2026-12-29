@@ -1,0 +1,326 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f5f6f8;
+    color: #20232a;
+    min-height: 100vh;
+}
+
+.container {
+    width: 90%;
+    max-width: 760px;
+    margin: 60px auto;
+}
+
+/* Header */
+
+.header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo h1 {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.logo-icon {
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.header p {
+    color: #777;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* Search */
+
+.search-section {
+    margin-bottom: 25px;
+}
+
+.search-section form {
+    display: flex;
+    gap: 10px;
+}
+
+.search-section input {
+    flex: 1;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    background: white;
+}
+
+.search-section input:focus {
+    border-color: #333;
+}
+
+.search-section button {
+    padding: 0 24px;
+    background: #20232a;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.search-section button:hover {
+    background: #383d47;
+}
+
+.hint {
+    font-size: 12px;
+    color: #888;
+    margin-top: 10px;
+}
+
+/* Status */
+
+.status {
+    text-align: center;
+    font-size: 14px;
+    color: #777;
+    margin: 15px 0;
+    min-height: 20px;
+}
+
+/* Profile */
+
+.profile-card {
+    background: white;
+    padding: 25px;
+    border: 1px solid #e8e8e8;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+.profile-top {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.profile-top img {
+    width: 95px;
+    height: 95px;
+    border-radius: 50%;
+    object-fit: cover;
+    background: #eee;
+}
+
+.profile-info h2 {
+    font-size: 21px;
+    margin-bottom: 5px;
+}
+
+.profile-info a {
+    font-size: 13px;
+    color: #777;
+    text-decoration: none;
+}
+
+.profile-info p {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #666;
+    line-height: 1.5;
+}
+
+/* Statistics */
+
+.profile-details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.detail {
+    background: #f6f7f9;
+    padding: 16px 10px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.detail span {
+    display: block;
+    color: #777;
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+.detail strong {
+    font-size: 20px;
+}
+
+/* Extra information */
+
+.extra-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    padding: 20px 0;
+    border-top: 1px solid #eee;
+    font-size: 13px;
+    color: #666;
+}
+
+.extra-info a {
+    color: #333;
+    text-decoration: none;
+}
+
+/* GitHub Button */
+
+.github-btn {
+    display: block;
+    text-align: center;
+    padding: 13px;
+    background: #20232a;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.github-btn:hover {
+    background: #383d47;
+}
+
+/* Repositories */
+
+.repo-section {
+    margin-top: 35px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+}
+
+.section-heading h2 {
+    font-size: 19px;
+}
+
+.section-heading select {
+    padding: 9px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    background: white;
+    outline: none;
+}
+
+.repo-list {
+    display: grid;
+    gap: 12px;
+}
+
+.repo-card {
+    background: white;
+    padding: 18px;
+    border: 1px solid #e8e8e8;
+    border-radius: 9px;
+}
+
+.repo-card h3 {
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.repo-card p {
+    font-size: 13px;
+    color: #777;
+    line-height: 1.5;
+}
+
+.repo-meta {
+    display: flex;
+    gap: 18px;
+    margin-top: 15px;
+    font-size: 12px;
+    color: #666;
+}
+
+.repo-card a {
+    color: #20232a;
+    text-decoration: none;
+}
+
+/* Utility */
+
+.hidden {
+    display: none;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    margin-top: 50px;
+    font-size: 12px;
+    color: #999;
+}
+
+/* Responsive */
+
+@media (max-width: 500px) {
+
+    .container {
+        width: 92%;
+        margin: 35px auto;
+    }
+
+    .logo h1 {
+        font-size: 23px;
+    }
+
+    .profile-card {
+        padding: 18px;
+    }
+
+    .profile-top {
+        align-items: flex-start;
+        gap: 13px;
+    }
+
+    .profile-top img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .profile-info h2 {
+        font-size: 17px;
+    }
+
+    .extra-info {
+        grid-template-columns: 1fr;
+    }
+
+    .search-section button {
+        padding: 0 16px;
+    }
+}
